@@ -1,0 +1,16 @@
+{
+  "name": "windows-explorer",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"bun run dev:backend\" \"bun run dev:frontend\"",
+    "dev:backend": "cd apps/backend && bun run dev",
+    "dev:frontend": "cd apps/frontend && bun run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
